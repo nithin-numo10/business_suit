@@ -5,6 +5,8 @@ app_description = "Business Suit"
 app_email = "nihtin.m@numocity.com"
 app_license = "mit"
 
+fixtures = ["Property Setter", "DocType", "Module"]
+
 # Apps
 # ------------------
 
